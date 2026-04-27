@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mecanică - Proiect Atestat</title>
+  <style>
+    body{margin:0;font-family:Arial, sans-serif;background:#eef2f7}
+    header{background:#1f2937;color:#fff;padding:20px;text-align:center}
+    nav{background:#374151;display:flex;justify-content:center;gap:20px;padding:10px;flex-wrap:wrap}
+    nav a{color:#fff;text-decoration:none;font-weight:bold}
+    nav a:hover{color:#facc15}
+    section{background:#fff;margin:15px;border-radius:12px;padding:20px;box-shadow:0 4px 10px rgba(0,0,0,0.1)}
+    h2{color:#1f2937}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:15px}
+    img{width:100%;border-radius:10px}
+    button{padding:10px 15px;border:none;border-radius:8px;background:#2563eb;color:#fff;cursor:pointer}
+    button:hover{background:#1d4ed8}
+    footer{background:#1f2937;color:#fff;text-align:center;padding:10px;margin-top:20px}
+    input, textarea{width:100%;padding:10px;margin-top:8px;border-radius:6px;border:1px solid #ccc}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Mecanică</h1>
+  <p>Proiect pentru Atestatul de Informatică</p>
+</header>
+
+<nav>
+  <a href="#def">Definiție</a>
+  <a href="#miscare">Mișcare</a>
+  <a href="#forte">Forțe</a>
+  <a href="#legi">Legi</a>
+  <a href="#quiz">Quiz</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="def">
+  <h2>Ce este mecanica?</h2>
+  <p>Mecanica este ramura fizicii care studiază mișcarea corpurilor și forțele care acționează asupra lor.</p>
+</section>
+
+<section id="miscare">
+  <h2>Tipuri de mișcare</h2>
+  <div class="grid">
+    <div>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Uniform_motion.gif">
+      <p>Mișcare uniformă</p>
+    </div>
+    <div>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Circular_motion.gif">
+      <p>Mișcare circulară</p>
+    </div>
+  </div>
+</section>
+
+<section id="forte">
+  <h2>Forțe</h2>
+  <ul>
+    <li>Forța gravitațională</li>
+    <li>Forța de frecare</li>
+    <li>Forța elastică</li>
+  </ul>
+</section>
+
+<section id="legi">
+  <h2>Legile lui Newton</h2>
+  <ol>
+    <li>Legea inerției</li>
+    <li>F = m * a</li>
+    <li>Acțiune și reacțiune</li>
+  </ol>
+  <button onclick="alert('F = m * a este formula fundamentală!')">Află mai mult</button>
+</section>
+
+<section id="quiz">
+  <h2>Quiz de mecanică</h2>
+  <p>Ce reprezintă F în formula F = m * a?</p>
+  <button onclick="checkAnswer('a')">Forță</button>
+  <button onclick="checkAnswer('b')">Frecare</button>
+  <p id="result"></p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form onsubmit="return submitForm()">
+    <label>Nume:</label>
+    <input type="text" required>
+    <label>Mesaj:</label>
+    <textarea required></textarea>
+    <button type="submit">Trimite</button>
+  </form>
+</section>
+
+<footer>
+  <p>Proiect realizat pentru atestat</p>
+</footer>
+
+<script>
+function checkAnswer(ans){
+  let res = document.getElementById('result');
+  if(ans==='a') res.innerHTML='Corect!';
+  else res.innerHTML='Greșit!';
+}
+
+function submitForm(){
+  alert('Mesaj trimis!');
+  return false;
+}
+</script>
+
+</body>
+</html>
